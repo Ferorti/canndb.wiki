@@ -1,12 +1,10 @@
 ## 1. Contexto del Proyecto
 GENis surge como una solución tecnológica ante la necesidad crítica de mejorar la eficacia de la Justicia Penal en Argentina. Basado en estadísticas del año 2015, el sistema se diseñó para abordar un universo delictivo que incluía:
-* **Homicidios dolosos** 
-* **Delitos contra la integridad sexual**
-* **Lesiones dolosas**
+* **Homicidios dolosos:** ~2.700 casos anuales.
+* **Delitos contra la integridad sexual:** ~16.000 casos anuales.
+* **Lesiones dolosas:** ~181.000 casos anuales.
 
 Ante este escenario, GENis se posiciona como una herramienta clave para convertir la evidencia genética en condenas efectivas o exclusiones de sospechosos.
-
-
 
 ## 2. ¿Qué es GENis?
 Es una plataforma informática de vanguardia diseñada para la gestión, almacenamiento y comparación de perfiles de ADN forense. Es el resultado de un esfuerzo conjunto entre el Ministerio de Ciencia, Tecnología e Innovación Productiva y la **Fundación Sadosky**.
