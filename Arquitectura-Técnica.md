@@ -1,7 +1,4 @@
-# Arquitectura Técnica
-
 GENis utiliza una arquitectura moderna basada en servicios y procesamiento distribuido para manejar grandes volúmenes de datos genéticos.
-
 
 
 ## Stack de Desarrollo
