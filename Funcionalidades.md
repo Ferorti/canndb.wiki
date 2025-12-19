@@ -1,6 +1,4 @@
-# Funcionalidades del Sistema
-
-El sistema GENis está dividido en módulos estratégicos que cubren el flujo de trabajo forense:
+GENis está dividido en módulos estratégicos que cubren el flujo de trabajo forense:
 
 ## 1. Gestión de Perfiles
 * Carga de perfiles de imputados, víctimas y evidencias (escena del crimen).
