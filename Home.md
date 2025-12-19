@@ -25,7 +25,7 @@ El sistema se basa en tecnologías robustas y escalables de código abierto:
 1. [[Visión General y Objetivos]]
 2. [[Arquitectura Técnica]]
 3. [[Funcionalidades del Sistema]]
-4. [[Estándares Científicos e Internacionales]]
+4. [[Estándares Científicos y normativas]]
 5. [[Seguridad y Auditoría]]
 
 
