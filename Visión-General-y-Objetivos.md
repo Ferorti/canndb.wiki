@@ -1,10 +1,8 @@
-# Visión General y Objetivos
-
 ## 1. Contexto del Proyecto
 GENis surge como una solución tecnológica ante la necesidad crítica de mejorar la eficacia de la Justicia Penal en Argentina. Basado en estadísticas del año 2015, el sistema se diseñó para abordar un universo delictivo que incluía:
-* **Homicidios dolosos:** ~2.700 casos anuales.
-* **Delitos contra la integridad sexual:** ~16.000 casos anuales.
-* **Lesiones dolosas:** ~181.000 casos anuales.
+* **Homicidios dolosos** 
+* **Delitos contra la integridad sexual**
+* **Lesiones dolosas**
 
 Ante este escenario, GENis se posiciona como una herramienta clave para convertir la evidencia genética en condenas efectivas o exclusiones de sospechosos.
 
