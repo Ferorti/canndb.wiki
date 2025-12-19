@@ -9,7 +9,7 @@ Ante este escenario, GENis se posiciona como una herramienta clave para converti
 ## 2. ¿Qué es GENis?
 Es una plataforma informática de vanguardia diseñada para la gestión, almacenamiento y comparación de perfiles de ADN forense. Es el resultado de un esfuerzo conjunto entre el Ministerio de Ciencia, Tecnología e Innovación Productiva y la **Fundación Sadosky**.
 
-### Objetivos Estratégicos
+### 🎯 Objetivos Estratégicos
 * **Digitalización Forense:** Reemplazar los métodos manuales por un sistema automatizado de cotejo.
 * **Soberanía Nacional:** Proveer a las provincias argentinas de un software propio, evitando la dependencia de herramientas extranjeras costosas o cerradas.
 * **Estandarización:** Unificar los criterios de carga y análisis entre los laboratorios regionales para facilitar la colaboración interjurisdiccional.
@@ -23,7 +23,7 @@ GENis se rige por cuatro pilares fundamentales que garantizan su integridad y ef
 * **Seguridad por Diseño:** Implementación de autenticación de doble factor, criptografía, trazabilidad total y auditoría constante como un proceso de mejora continua.
 * **Software Libre y Abierto:** Publicación del código fuente y uso exclusivo de herramientas con licencias libres para asegurar la auditabilidad, eliminando excepciones en la visibilidad de errores o reportes.
 
-> Para mayor detalle consultar la [Declaración de Principios de GENis](https://github.com/fundacion-sadosky/genis/files/10573989/Declaracion.de.principios.de.GENis.pdf).
+> Para mayor detalle, consultar la [Declaración de Principios de GENis 🔗](https://github.com/fundacion-sadosky/genis/files/10573989/Declaracion.de.principios.de.GENis.pdf).
 
 ## 4. Público Objetivo y Usuarios
 El sistema está diseñado para ser utilizado por:
