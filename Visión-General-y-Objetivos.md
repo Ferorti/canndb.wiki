@@ -23,6 +23,8 @@ GENis se rige por cuatro pilares fundamentales que garantizan su integridad y ef
 * **Seguridad por Diseño:** Implementación de autenticación de doble factor, criptografía, trazabilidad total y auditoría constante como un proceso de mejora continua.
 * **Software Libre y Abierto:** Publicación del código fuente y uso exclusivo de herramientas con licencias libres para asegurar la auditabilidad, eliminando excepciones en la visibilidad de errores o reportes.
 
+> Para mayor detalle consultar la [[Declaración de Principios de GENis]](https://github.com/fundacion-sadosky/genis/wiki#cooperacion-institucional-nacional:~:text=Declaraci%C3%B3n%20de%20principios%20de%20GENis).
+
 ## 4. Público Objetivo y Usuarios
 El sistema está diseñado para ser utilizado por:
 * **Laboratorios de Genética Forense:** Para la carga y análisis técnico de perfiles.
