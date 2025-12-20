@@ -2,6 +2,8 @@
 
 Bienvenido a la documentación técnica de **GENis**, una herramienta integral diseñada para potenciar la eficacia de la Justicia Criminal a través del análisis avanzado de ADN.
 
+![alt](https://drive.usercontent.google.com/download?id=13DMcZ-OWYUN7HyQW-Hi4F-4MrnvIzuRq)
+
 ## 🧬 ¿Qué es GENis?
 
 El software GENis es una herramienta informática desarrollada por la [Fundación Dr. Manuel Sadosky](https://www.fundacionsadosky.org.ar/) que permite contrastar perfiles genéticos provenientes de muestras biológicas.
