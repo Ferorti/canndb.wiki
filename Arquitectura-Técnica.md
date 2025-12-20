@@ -21,4 +21,5 @@ GENis utiliza una arquitectura moderna basada en servicios y procesamiento distr
 * **Trazabilidad:** Sistema de auditoría completa sobre cada acción del usuario.
 
 > [Manual de instalación](https://github.com/fundacion-sadosky/genis/files/9739746/instalacion.pdf).
+
 > [Manual de uso](https://github.com/fundacion-sadosky/genis/files/9739748/manual.pdf).
