@@ -5,11 +5,11 @@
 
 ### 🛠️ Documentación Técnica
 * [[Arquitectura Técnica]]
-* [[Funcionalidades Clave]]
+* [[Funcionalidades]]
 * [[Validaciones Científicas]]
 
 ### 🚀 Instalación y Soporte
-* [[Guía de Instalación]]
+* [[Instalación]]
 * [[Solución de Problemas Frecuentes]]
 * [[Mejores Prácticas]]
 
