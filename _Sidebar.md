@@ -5,7 +5,7 @@
 
 ### 🛠️ Documentación Técnica
 * [[Arquitectura Técnica]]
-* [[Funcionalidades]]
+* [[Funcionalidades del sistema]]
 * [[Validaciones Científicas]]
 
 ### 🚀 Instalación y Soporte
