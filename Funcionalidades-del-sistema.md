@@ -11,6 +11,7 @@
 * Alta de mezclas
 * Etiquetado de mezclas:
     * Con etiquetas existentes
+    * Con etiquetas genéricas
 * Para los genetistas: aceptación o rechazo de los análisis dados de alta masivamente
 * Búsquedas avanzadas por datos de la muestra
 
