@@ -1,16 +1,36 @@
-GENis está dividido en módulos estratégicos que cubren el flujo de trabajo forense:
+# Funcionalidades Clave de GENis
 
-## 1. Gestión de Perfiles
-* Carga de perfiles de imputados, víctimas y evidencias (escena del crimen).
-* Soporte para múltiples laboratorios.
+## 🧬 Perfiles
+* Alta datos de la muestra (metadata) manual
+* Modificación de datos de la muestra
+* Alta de análisis manual (con doble carga)
+* Alta de análisis individual a través de archivo
+* Ampliación de genotipificación manualmente y a través de archivo
+* Alta masiva de análisis
+* Alta de electroferogramas
+* Alta de mezclas
+* Etiquetado de mezclas:
+    * Con etiquetas existentes
+* Para los genetistas: aceptación o rechazo de los análisis dados de alta masivamente
+* Búsquedas avanzadas por datos de la muestra
 
-## 2. Herramientas de Matching
-* **Búsqueda Parametrizada:** Comparación inteligente entre subcategorías de perfiles.
-* **Gestión de Hits:** Clasificación de coincidencias como "Hit" o "Descarte".
+## 🔍 Matching
+* Matches de perfiles para cromosomas:
+    * Autosómicos, X, Y, Mitocondrial
+* Matches con severidad Alta, Media y Baja (según especificaciones ENFSI)
+* Cálculo de Random Matching Probability (RMP) y Likelihood Ratio (LR) parametrizable por:
+    * Modelos: Hardy-Weinberg, NRC II Recomendación 4.1 y NRC II
+    * Generación de hipótesis para cálculo de LR con parámetros de drop-in, drop-out, subestructura poblacional y cantidad de desconocidos en cada una.
+    * Bases de frecuencias alélicas
+* Matching contra perfiles de mezcla
+* Matching parametrizable por subcategorías de los perfiles
+* Saseo de frecuencias alélicas
 
-## 3. Análisis Estadístico Avanzado
-* **Cálculo de LR (Likelihood Ratio):**
-    * Parámetros de *drop-in* y *drop-out*.
-    * Subestructura poblacional.
-    * Estimación de contribuyentes en mezclas.
-* **Bases de Frecuencias:** Gestión de frecuencias alélicas por población específica.
+## 🔔 Notificaciones
+* Nuevos perfiles dados de alta cuyos análisis están pendientes
+* Nuevos análisis dados de alta masivamente pendientes de aprobación o rechazo
+* Perfiles a cargo del usuario que son parte de un match
+
+## Otras Funcionalidades
+* Alta de laboratorios
+* Alta de genetistas (no usuarios del sistema)
