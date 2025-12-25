@@ -1,11 +1,11 @@
 ### 🇦🇷 Proyecto GENis
 * [[Home]]
 * [[Visión General y Objetivos]]
-* [[Soberanía y Convenios]]
+* [[Funcionalidades del sistema]]
 
 ### 🛠️ Documentación Técnica
+* [[Estándares Científicos y Normativas]]
 * [[Arquitectura Técnica]]
-* [[Funcionalidades del sistema]]
 * [[Validaciones Científicas]]
 
 ### 🚀 Instalación y Soporte
@@ -14,4 +14,6 @@
 * [[Mejores Prácticas]]
 
 ### 🌎 Comunidad
+* [[Organismos Promotores]]
+* [[Ecosistema GENis]]
 * [[Cooperación Internacional]]
