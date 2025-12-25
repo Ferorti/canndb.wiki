@@ -23,3 +23,5 @@ GENis utiliza una arquitectura moderna basada en servicios y procesamiento distr
 * **Encriptación:** AES 256-bit y OpenSSL.
 * **Autenticación:** Soporte para Google Authenticator y LastPass Multifactor.
 * **Trazabilidad:** Sistema de auditoría completa sobre cada acción del usuario.
+
+
