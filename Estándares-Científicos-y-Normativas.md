@@ -7,7 +7,7 @@ Para asegurar la validez de las pruebas en juicio, GENis implementa los modelos 
 
 ## 📑 Publicaciones en medios científicos
 * [GENis, an open-source multi-tier forensic DNA information system](https://github.com/fundacion-sadosky/genis/files/10669624/Paper.FSI.GENis.2020.pdf)
-* [First-degree familial relationships coincidences in a population database of Jujuy (Argentina) compared with simulated populations](https://github.com/fundacion-sadosky/genis/files/10580933/Paper.FSI.Base.de.datos.de.Jujuy.2019.pdf)
+** [First-degree familial relationships coincidences in a population database of Jujuy (Argentina) compared with simulated populations](https://github.com/fundacion-sadosky/genis/files/10580933/Paper.FSI.Base.de.datos.de.Jujuy.2019.pdf)
 * [Bayesian networks for DNA-based kinship analysis: Functionality and validation of the GENis missing person identification module](https://github.com/fundacion-sadosky/genis/files/10580938/Paper.FSI.Modulo.MPI.GENis.2022.Full.pdf)
 * [The missing person problem through the lens of information theory](https://github.com/user-attachments/files/20232664/The.missing.person.problem.through.the.lens.of.information.theory.pdf)
 * [GENis: Open Source Forensic Genetics Software for Judicial Cooperation](https://github.com/user-attachments/files/20232687/3653291.pdf)
@@ -27,7 +27,7 @@ El diseño y desarrollo siguen los lineamientos de:
 
 ## 🤝 Cooperación institucional
 
-### 🇦🇷 Nacionales (Argentina)
+###  🇦🇷 Nacionales (Argentina)
 
 * [Convenio Marco con la Junta Federal de Cortes y Superiores Tribunales de las Provincias Argentinas](https://github.com/user-attachments/files/20233268/Convenio.Marco.con.JUFEJUS.pdf)
 * [Acta Complementaria con la Junta Federal de Cortes y Superiores Tribunales de las Provincias Argentinas](https://github.com/user-attachments/files/20233277/Acta.Complementaria.con.JUFEJUS.pdf)
@@ -45,7 +45,7 @@ El diseño y desarrollo siguen los lineamientos de:
 * [Acta Acuerdo Excmo. Superior Tribunal de Justicia de Sgo. del Estero - Fundación Sadosky - GENis](https://github.com/user-attachments/files/20233906/Acta.Acuerdo.Excmo.Superior.Tribunal.de.Justicia.de.Sgo.del.Estero.-.Fundacion.Sadosky.-.GENis.pdf)
 * [Acta Acuerdo Poder Judicial de la Provincia de Jujuy - Fundación Sadosky - GENis](https://github.com/user-attachments/files/20233913/Acta.Acuerdo.Poder.Judicial.de.la.Provincia.de.Jujuy.-.Fundacion.Sadosky.-.GENis.pdf)
 
-### 🌎 Internacional
+### 🌎 Internacionales
 * [Carta de Requerimiento Ciudad de México 2019](https://github.com/user-attachments/files/20233081/Carta_JDG_CDMX_MINCYT_AR.pdf)
 * [Nota de requerimiento Rector Universidad Policial de Bolivia.pdf](https://github.com/user-attachments/files/20233102/Nota.de.requerimiento.Rector.Universidad.Policial.de.Bolivia.pdf)
 * [Nota de solicitud de República Dominicana](https://github.com/user-attachments/files/20233118/Nota.de.solicitud.de.Lic.Leon.pdf)
@@ -53,7 +53,7 @@ El diseño y desarrollo siguen los lineamientos de:
 * [Acta Colaboración GENis - Instituto de Investigaciones Técnico Científicas de la Universidad Policial de Bolivia](https://github.com/user-attachments/files/20233303/Acta.Colaboracion.GENis.-.IITCUP.pdf)
 
 
-## 🏛️ Estándares y mejores prácticas
+##  🏛️ Estándares y mejores prácticas
 
 * [DNA Commission of the ISFG - Recommendation on the validation of software 2016](https://github.com/user-attachments/files/20232679/DNA.Commission.of.the.ISFG.-.Recommendation.on.the.validation.of.software.2016.-.pdf)
 * [Guideline for DNA Database Management Review and Recommendations - ENFSI 2023](https://github.com/user-attachments/files/20232684/2023.GUIDELINE.FOR.DNA.DATABASE.MANAGEMENT.REVIEW.AND.RECOMMENDATIONS.-.ENFSI.pdf)
