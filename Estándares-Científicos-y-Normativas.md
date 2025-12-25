@@ -12,7 +12,7 @@ Para asegurar la validez de las pruebas en juicio, GENis implementa los modelos 
 * [The missing person problem through the lens of information theory](https://github.com/user-attachments/files/20232664/The.missing.person.problem.through.the.lens.of.information.theory.pdf)
 * [GENis: Open Source Forensic Genetics Software for Judicial Cooperation](https://github.com/user-attachments/files/20232687/3653291.pdf)
 
-## Validaciones Nacionales
+## ✔️ Validaciones Nacionales
 * [Informe Final Instituo de Ciencias de la Computación - UBA - Matching](https://github.com/user-attachments/files/20232883/Informe.Final.ICC.Matching.pdf)
 * [Informe Final Instituo de Ciencias de la Computación - UBA - Valoracion estadistica](https://github.com/user-attachments/files/20232884/Informe.Final.ICC.Valoracion.estadistica.pdf)
 * [Informe Final GENis Universidad Nacional de Quilmes.pdf](https://github.com/user-attachments/files/20232982/Informe.Final.GENis.UNQ.pdf)
@@ -25,7 +25,9 @@ El diseño y desarrollo siguen los lineamientos de:
 1. **ENFSI:** European Network of Forensic Science Institutes.
 2. **ISFG:** International Society for Forensic Genetics.
 
-## Cooperación institucional nacional (Argentina)
+## 🤝 Cooperación institucional
+
+### Nacionales (Argentina)
 
 * [Convenio Marco con la Junta Federal de Cortes y Superiores Tribunales de las Provincias Argentinas](https://github.com/user-attachments/files/20233268/Convenio.Marco.con.JUFEJUS.pdf)
 * [Acta Complementaria con la Junta Federal de Cortes y Superiores Tribunales de las Provincias Argentinas](https://github.com/user-attachments/files/20233277/Acta.Complementaria.con.JUFEJUS.pdf)
@@ -43,7 +45,7 @@ El diseño y desarrollo siguen los lineamientos de:
 * [Acta Acuerdo Excmo. Superior Tribunal de Justicia de Sgo. del Estero - Fundación Sadosky - GENis](https://github.com/user-attachments/files/20233906/Acta.Acuerdo.Excmo.Superior.Tribunal.de.Justicia.de.Sgo.del.Estero.-.Fundacion.Sadosky.-.GENis.pdf)
 * [Acta Acuerdo Poder Judicial de la Provincia de Jujuy - Fundación Sadosky - GENis](https://github.com/user-attachments/files/20233913/Acta.Acuerdo.Poder.Judicial.de.la.Provincia.de.Jujuy.-.Fundacion.Sadosky.-.GENis.pdf)
 
-## Cooperación institucional internacional
+### 🌎 Internacional
 * [Carta de Requerimiento Ciudad de México 2019](https://github.com/user-attachments/files/20233081/Carta_JDG_CDMX_MINCYT_AR.pdf)
 * [Nota de requerimiento Rector Universidad Policial de Bolivia.pdf](https://github.com/user-attachments/files/20233102/Nota.de.requerimiento.Rector.Universidad.Policial.de.Bolivia.pdf)
 * [Nota de solicitud de República Dominicana](https://github.com/user-attachments/files/20233118/Nota.de.solicitud.de.Lic.Leon.pdf)
