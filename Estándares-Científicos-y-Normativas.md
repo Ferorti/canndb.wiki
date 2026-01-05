@@ -70,7 +70,10 @@ El diseño y desarrollo siguen los lineamientos de:
 <table>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
-    <td><b>Ministerio de Justicia de la Nación</b></td>
+    <td><b>Ministerio de Justicia de la Nación</b><br/>
+<small>Acta [<a href="URL_DEL_LINK">Link</a>]</small>
+</td>
+
 </tr>
 <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
@@ -79,5 +82,16 @@ El diseño y desarrollo siguen los lineamientos de:
 <tr>
     <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
     <td><b>Poder Judicial de la Provincia de Jujuy</b></td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <td width="80"><img src="URL_DEL_LOGO" width="60"></td>
+    <td>
+      <b>Ministerio de Justicia</b><br>
+      <small>Acta [<a href="URL_DEL_LINK">Link</a>]</small>
+    </td>
   </tr>
 </table>
