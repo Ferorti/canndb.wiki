@@ -65,3 +65,19 @@ El diseño y desarrollo siguen los lineamientos de:
 * [What influences public views on forensic (2019)](https://github.com/user-attachments/files/20232863/What.influences.public.views.on.forensic.2019.pdf)
 * [CECTE - Consideraciones ética sobre el desarrollo de herramientas informáticas con fines de genética forense](https://github.com/user-attachments/files/20233394/CECTE.-.Consideraciones.etica.sobre.el.desarrollo.de.herramientas.informaticas.con.fines.de.genetica.forense.pdf)
 
+
+
+<table>
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Ministerio de Justicia de la Nación</b></td>
+</tr>
+<tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Ministerio de Seguridad de la Nación</b></td>
+  </tr>
+<tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Poder Judicial de la Provincia de Jujuy</b></td>
+  </tr>
+</table>
