@@ -71,7 +71,7 @@ El diseño y desarrollo siguen los lineamientos de:
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
     <td><b>Ministerio de Justicia de la Nación</b><br/>
-<small>Acta [<a href="URL_DEL_LINK">Link</a>]</small>
+<small><a href="https://github.com/user-attachments/files/20233630/Convenio.de.Cesion.al.Ministerio.de.Seguridad.de.la.Nacion.pdf">Convenio de cesión</a></small>
 </td>
 
 </tr>
