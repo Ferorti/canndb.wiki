@@ -95,3 +95,97 @@ El diseño y desarrollo siguen los lineamientos de:
     </td>
   </tr>
 </table>
+
+
+<table>
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Junta Federal de Cortes y Superiores Tribunales (JUFEJUS)</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233268/Convenio.Marco.con.JUFEJUS.pdf">Convenio Marco</a></small></td>
+  </tr>
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Junta Federal de Cortes y Superiores Tribunales (JUFEJUS)</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233277/Acta.Complementaria.con.JUFEJUS.pdf">Acta Complementaria</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Supremo Tribunal de Justicia de la Provincia de Chubut</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233472/Convenio.Supremo.Tribunal.de.Justicia.de.la.Provincia.de.Chubut.pdf">Convenio</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Ministerio de Justicia y Derechos Humanos y Fundación Sadosky</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233484/Convenio.Marco.Ministerio.de.Justicia.y.Derechos.Humanos.y.Fundacion.Sadosky.pdf">Convenio Marco</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Proyecto GENis</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233583/Acta.de.Aprobacion.de.las.Especificaciones.Tecnicas.Originales.de.GENis.pdf">Acta de Aprobación de Especificaciones Técnicas</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Ministerio de Seguridad de la Nación</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233630/Convenio.de.Cesion.al.Ministerio.de.Seguridad.de.la.Nacion.pdf">Convenio de Cesión</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Suprema Corte de Justicia de la Provincia de Buenos Aires</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233782/Convenio.Marco.Suprema.Corte.de.Justicia.de.la.Provincia.de.Buenos.Aires.pdf">Convenio Marco</a></small></td>
+  </tr>
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Suprema Corte de Justicia de la Provincia de Buenos Aires</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233793/Acta.Complementaria.del.Convenio.Marco.Suprema.Corte.de.Justicia.de.la.Provincia.de.Buenos.Aires.pdf">Acta Complementaria</a></small></td>
+  </tr>
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Suprema Corte de Justicia de la Provincia de Buenos Aires</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233810/Resolucion.N.786-2018.de.la.Suprema.Corte.de.Justicia.de.la.Provincia.de.Buenos.Aires.pdf">Resolución Nº 786-2018</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Ministerio Público de la Provincia de Buenos Aires</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233831/Convenio.Ministerio.Publico.de.la.Provincia.de.Buenos.Aires.-.Fundacion.Sadosky.pdf">Convenio Sadosky - GENis</a></small></td>
+  </tr>
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Ministerio de Seguridad de la Provincia de Buenos Aires</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233845/Convenio.Marco.Ministerio.de.Serguridad.de.la.Provincia.de.Buenos.Aires.-.Fundacion.Sadosky.pdf">Convenio Marco</a></small></td>
+  </tr>
+  <tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Sello_Ministerio_de_Justicia_-_Argentina.png/250px-Sello_Ministerio_de_Justicia_-_Argentina.png" width="80" height="80"></td>
+    <td><b>Ministerio de Seguridad de la Provincia de Buenos Aires</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233859/Acta.Complementaria.Ministerio.de.Seguridad.de.la.Provincia.de.Buenos.Aires.-.Fundacion.Sadosky.pdf">Acta Complementaria</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Ministerio Público Fiscal de la Provincia de Chubut</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233869/Acta.Acuerdo.Ministerio.Publico.Fiscal.de.la.Provincia.de.Chubut.-.Fundacion.Sadosky.-.GENis.pdf">Acta Acuerdo</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Poder Judicial de la Provincia de Formosa</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233889/Acta.Acuerdo.Poder.Judicial.de.la.Provincia.de.Formosa.-.Fundacion.Sadosky.-.GENis.pdf">Acta Acuerdo</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Superior Tribunal de Justicia de Santiago del Estero</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233906/Acta.Acuerdo.Excmo.Superior.Tribunal.de.Justicia.de.Sgo.del.Estero.-.Fundacion.Sadosky.-.GENis.pdf">Acta Acuerdo</a></small></td>
+  </tr>
+
+  <tr>
+    <td><img src="https://capsap.org.ar/wp-content/uploads/2023/06/pjpj.png" width="80" height="80"></td>
+    <td><b>Poder Judicial de la Provincia de Jujuy</b><br/>
+    <small><a href="https://github.com/user-attachments/files/20233913/Acta.Acuerdo.Poder.Judicial.de.la.Provincia.de.Jujuy.-.Fundacion.Sadosky.-.GENis.pdf">Acta Acuerdo</a></small></td>
+  </tr>
+</table>
