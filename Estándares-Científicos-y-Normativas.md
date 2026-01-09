@@ -22,8 +22,18 @@ Para asegurar la validez de las pruebas en juicio, GENis implementa los modelos 
 
 ## 🏛️ Organismos de Referencia
 El diseño y desarrollo siguen los lineamientos de:
-1. **ENFSI:** European Network of Forensic Science Institutes [🔗](https://enfsi.eu/).
-2. **ISFG:** International Society for Forensic Genetics [🔗](https://www.isfg.org/).
+
+<img src="https://upload.wikimedia.org/wikipedia/en/f/f1/European_Network_of_Forensic_Science_Institutes_logo_%28enfsi-logo%29.png" width="450" height="180">
+
+**ENFSI:** European Network of Forensic Science Institutes [🔗](https://enfsi.eu/).
+
+
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/ISFG_logo.png" width="450" height="180">
+
+ **ISFG:** International Society for Forensic Genetics [🔗](https://www.isfg.org/).
+
+
 
 ## 🤝 Cooperación institucional
 
